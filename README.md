@@ -1,16 +1,31 @@
-## Hi there 👋
+# Greetings, I'm BostonBeagle
 
-<!--
-**BostonBeagle/BostonBeagle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer · C#
 
-Here are some ideas to get you started:
+I'm a network engineer. Terminal dweller.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Native Danish, learning Thai
+
+## Toolbox
+
+- `Python & FastAPI`
+- `HTML & CSS`
+- `TypeScript & Next.js`
+- `Kotlin & Android`
+- `JavaScript`
+
+## Fun fact
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+## Quick intro
+
+- 🔭 Currently building a browser extension
+- 🌱 Learning Dutch and Polish
+
+## When I'm not coding
+
+- Enjoys game dev
+- Happiest with a coffee and a blank page
